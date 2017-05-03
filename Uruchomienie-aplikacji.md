@@ -4,5 +4,6 @@ Po zainstalowaniu aplikacji na urządzeniu mobilnym, w menu zostaje utworzony od
 Po uruchomieniu aplikacji Użytkownik zostaje poproszony o wybranie jednej z dostępnych opcji, logowanie lub rejestracja. 
 
 Aby przejść do informacji dotyczących procesu logowania kliknij [[Tutaj|Logowanie]]. 
+
 Aby przejść do informacji dotyczących procesu rejestracji kliknij [[Tutaj|Rejestracja]]. 
 
