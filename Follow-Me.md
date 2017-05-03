@@ -9,4 +9,4 @@ _Aplikacja "Follow Me" pozwala na udostępnienie lub odebranie danych o lokaliza
 _* Szymon Nitecki - Team Manager_
 _* Roksana Butryn_
 
-                                                                                                  [[Logowanie|Logowanie]]
+                                                                                               [[Logowanie|internal-ref]]
