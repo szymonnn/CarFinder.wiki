@@ -1,0 +1,3 @@
+## Chat 
+
+Użytkownik ma możliwość wyboru z [menu](https://firebasestorage.googleapis.com/v0/b/bai-app-e48cd.appspot.com/o/4_menu_galaxys4_black_portrait.png?alt=media&token=020680d9-f0da-437d-a67e-4d1cf5eb915c) [zakładki](https://firebasestorage.googleapis.com/v0/b/bai-app-e48cd.appspot.com/o/8_chat_with_galaxys4_black_portrait.png?alt=media&token=7dd7b770-ad9d-49c2-a7c9-4745b28ee039) "Share location", która pozwala na wysłanie wiadomości do innego Użytkownika.  
