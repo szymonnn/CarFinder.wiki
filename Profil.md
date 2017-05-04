@@ -4,3 +4,4 @@ Użytkownik ma możliwość wyboru z [menu](https://firebasestorage.googleapis.c
 Po uruchomieniu zakładki Użytkownik może zobaczyć swoją nazwę, wybrany avatar oraz adres e-mail.
 Użytkownik ma możliwość zmiany swojego hasła za pomocą przycisku "Reset password". Po naciśnięciu tego przycisku pojawi się komunikat, iż na podany adres e-mail został wysłany link w celu zmiany hasła. 
 Użytkownik może wylogować się za pomocą przycisku "Logout". Po wylogowaniu Użytkownik zostaje przeniesiony do strony logowania. 
+
